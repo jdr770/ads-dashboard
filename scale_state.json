@@ -142,5 +142,21 @@
  "ES | ISO-RES | TEST VIDEOS | ABO | 2026-11": {
   "budget": 0.0,
   "since": "2026-11-02"
+ },
+ "ES | RESIDENTIEL | TEST SERIE 5 | 1 VIDEO = 1 ENSEMBLE | ABO": {
+  "budget": 0.0,
+  "since": "2026-12-01"
+ },
+ "ES | RESIDENTIEL | RESTE DE L'ESPAGNE (hors CyL) | PRODUCTION | CBO": {
+  "budget": 1600.0,
+  "since": "2026-12-01"
+ },
+ "ES | RESIDENTIEL | CASTILLA Y LEON | PRODUCTION | CBO": {
+  "budget": 320.0,
+  "since": "2026-12-01"
+ },
+ "ES | TERTIAIRE B2B (ISO-TER) | PRODUCTION | CBO": {
+  "budget": 260.0,
+  "since": "2026-12-01"
  }
 }
